@@ -68,6 +68,9 @@ jobs:
         working-directory: android
     steps:
       - uses: actions/checkout@v5
+      - name: Aplicar mudancas
+        working-directory: .
+        run: unzip -o Tenkaichi3-controle-e-desempenho.zip
 
       - uses: actions/setup-java@v5
         with:
